@@ -25,7 +25,7 @@ $ sudo chown -R jdoe ~/mygst    # where jdoe is your user ID
 Check to see if you need to use osxrelocator to adjust the library references in GStreamer's executables. Run:
 
 ```
-$ otool -L ~mygst/libexec/gstreamer-1.0/gst-plugin-scanner
+$ otool -L ~/mygst/libexec/gstreamer-1.0/gst-plugin-scanner
 ```
 
 The output will show which dynamic libraries (*.dylib) the scanner program uses. If you see absolute paths there (/Library/Frameworks/GStreamer.framework/…), then you need to do this adjustment. As of GStreamer 1.16. that is the case. A future release may not.
