@@ -50,5 +50,5 @@ GST_PLUGIN_PATH_1_0=~/mygst/lib/gstreamer-1.0
 GST_PLUGIN_SCANNER_1_0=~/mygst/libexec/gstreamer-1.0/gst-plugin-scanner
 ```
 
-Obviously, GStreamer in the field is not going to be at ~/mygst. You're going to package what you created at ~/mygst into your application's layout. So the paths you set in the property and environment variables will be dynamically generated based on where the application is running from,.
+Obviously, GStreamer in the field is not going to be at ~/mygst. You're going to package what you created at ~/mygst into your application's layout. So the paths you set in the property and environment variables will be dynamically generated based on where the application is running from.
 
